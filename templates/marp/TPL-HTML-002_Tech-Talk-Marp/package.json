@@ -1,0 +1,17 @@
+{
+  "name": "tpl-html-002-tech-talk-marp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TPL-HTML-002 Marp slide template (MIT)",
+  "scripts": {
+    "build:html": "npx @marp-team/marp-cli slides.md --theme ./themes/tech-clean.css -o dist/slides.html",
+    "build:pdf": "npx @marp-team/marp-cli slides.md --theme ./themes/tech-clean.css --pdf -o dist/slides.pdf",
+    "preview": "npx @marp-team/marp-cli -s . --theme ./themes/tech-clean.css"
+  }
+}
+
+
+
+
+
+

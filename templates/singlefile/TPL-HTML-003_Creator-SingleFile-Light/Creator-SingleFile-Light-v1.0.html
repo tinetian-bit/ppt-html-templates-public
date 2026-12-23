@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>极简自媒体大字报 — TPL-HTML-003 (单文件 HTML 模板)</title>
+  <style>
+    :root { --bg: #faf9f6; --ink: #111827; --muted: #6b7280; --accent: #dc2626; --line: #e5e7eb; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--ink);
+      font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; }
+    main { position: relative; width: 100vw; height: 100vh; }
+    section { position: absolute; inset: 0; padding: 9vh 9vw; display: none; flex-direction: column; justify-content: center; gap: 1.4rem; }
+    section.active { display: flex; }
+    .tag { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); }
+    h1 { font-size: clamp(2.6rem, 5.6vw, 4.8rem); line-height: 1.15; font-weight: 900; }
+    h2 { font-size: clamp(2rem, 3.8vw, 3.2rem); line-height: 1.25; font-weight: 800; }
+    p.lead { font-size: 1.35rem; color: var(--muted); max-width: 44rem; line-height: 1.65; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1rem; }
+    .item { border-top: 3px solid var(--ink); padding-top: 1rem; }
+    .item h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .item p { color: var(--muted); font-size: 1.05rem; line-height: 1.6; }
+    .big-num { font-size: clamp(4.5rem, 11vw, 8.5rem); font-weight: 900; color: var(--accent); line-height: 1; }
+    .nav { position: fixed; right: 2rem; bottom: 1.5rem; display: flex; align-items: center; gap: 0.7rem; }
+    .nav button { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 0.35rem 0.75rem; cursor: pointer; font-size: 1rem; }
+    .nav span { font-size: 0.95rem; color: var(--muted); min-width: 3.2rem; text-align: center; }
+    .bar { position: fixed; left: 0; bottom: 0; height: 4px; background: var(--accent); transition: width 0.2s ease; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="active">
+      <div class="tag">TPL-HTML-003 · 单文件 HTML 模板</div>
+      <h1>极简自媒体大字报</h1>
+      <p class="lead">零外部依赖、单文件可直接上传 ima 知识库，适合口播提词、录屏配图与快速观点演示。</p>
+    </section>
+    <section>
+      <div class="tag">01 / 核心观点钩子</div>
+      <h2>观众只用 3 秒决定看不看下去</h2>
+      <p class="lead">把每页压缩成 1 个明确结论 + 1 组辅助事实，比塞满 200 字更适合手机端观看。</p>
+    </section>
+    <section>
+      <div class="tag">02 / 三点拆解页型</div>
+      <h2>高频内容生产的三个关键动作</h2>
+      <div class="grid3">
+        <div class="item"><h3>定结构</h3><p>用固定页型承接开场、论据与收尾，减少临场犹豫。</p></div>
+        <div class="item"><h3>控字数</h3><p>单页主标题不超过 16 字，保证小屏清晰可读。</p></div>
+        <div class="item"><h3>快复用</h3><p>复制本文件改文字即可出新稿，全程离线秒开。</p></div>
+      </div>
+    </section>
+    <section>
+      <div class="tag">03 / 大数字冲击页型</div>
+      <div class="big-num">85%</div>
+      <h2>竖屏与横屏观众在 5 秒内完成视觉扫读</h2>
+    </section>
+    <section>
+      <div class="tag">04 / 结尾互动</div>
+      <h1>觉得有用，先收藏再实操</h1>
+      <p class="lead">使用键盘 ← / → 或空格翻页 · 可直接用任意文本编辑器修改本文件。</p>
+    </section>
+  </main>
+  <div class="nav">
+    <button type="button" id="p">←</button>
+    <span id="c">1 / 5</span>
+    <button type="button" id="n">→</button>
+  </div>
+  <div class="bar" id="b"></div>
+  <script>
+    (function(){
+      var s = Array.from(document.querySelectorAll("main > section"));
+      var c = document.getElementById("c"), b = document.getElementById("b"), i = 0;
+      function go(k){ i = Math.max(0, Math.min(s.length - 1, k));
+        s.forEach(function(el, j){ el.classList.toggle("active", j === i); });
+        c.textContent = (i + 1) + " / " + s.length;
+        b.style.width = ((i + 1) / s.length * 100) + "%"; }
+      document.addEventListener("keydown", function(e){
+        if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); go(i + 1); }
+        else if (e.key === "ArrowLeft") { e.preventDefault(); go(i - 1); }
+      });
+      document.getElementById("p").onclick = function(){ go(i - 1); };
+      document.getElementById("n").onclick = function(){ go(i + 1); };
+      go(0);
+    })();
+  </script>
+</body>
+</html>

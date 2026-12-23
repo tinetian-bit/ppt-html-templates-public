@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>暗黑科技发布会 — TPL-HTML-001 (reveal.js 离线模板)</title>
+  <link rel="stylesheet" href="./css/theme-dark.css" />
+</head>
+<body>
+  <div class="reveal" id="deck">
+    <div class="slides">
+      <section class="slide-cover">
+        <span class="kicker">TPL-HTML-001 · REVEAL.JS OFFLINE TEMPLATE</span>
+        <h1>暗黑科技发布会模板</h1>
+        <p class="subtitle">适用于 AI 工具评测、产品发布会与自媒体科技干货演示</p>
+        <div class="meta">主讲人 / 频道名称 · 2026.12</div>
+      </section>
+
+      <section>
+        <span class="kicker">01 / 核心亮点数据</span>
+        <h2>一次配置，全端智能体直读模板库</h2>
+        <div class="metric-row">
+          <div class="metric-card"><div class="num">10x</div><div class="lbl">提案起稿效率提升</div></div>
+          <div class="metric-card"><div class="num">100%</div><div class="lbl">离线本地可直接打开</div></div>
+          <div class="metric-card"><div class="num">0</div><div class="lbl">外部 CDN 依赖</div></div>
+        </div>
+      </section>
+
+      <section>
+        <span class="kicker">02 / 双栏对比页型</span>
+        <h2>传统做法 vs 模板化工作流</h2>
+        <div class="two-col">
+          <div class="panel">
+            <h3>传统手工排版</h3>
+            <ul>
+              <li>每次从零调整字号、配色与对齐</li>
+              <li>文件散落在微信与各磁盘，难以复用</li>
+              <li>难以直接给 AI 智能体批量调用</li>
+            </ul>
+          </div>
+          <div class="panel panel-accent">
+            <h3>HTML + ima 模板库</h3>
+            <ul>
+              <li>修改 <code>&lt;section&gt;</code> 即可生成新演示</li>
+              <li>统一 ID 与索引卡，跨端快速检索</li>
+              <li>天然支持代码高亮、动画与浏览器录屏</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <span class="kicker">03 / 代码展示页型</span>
+        <h2>标准 reveal.js 节点结构</h2>
+        <pre><code>&lt;div class="reveal"&gt;
+  &lt;div class="slides"&gt;
+    &lt;section&gt;&lt;h2&gt;你的页面标题&lt;/h2&gt;&lt;/section&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+      </section>
+
+      <section class="slide-cover">
+        <span class="kicker">THANK YOU</span>
+        <h1>感谢观看</h1>
+        <p class="subtitle">按 ← / → 或空格键切换页面 · 支持直接替换文本与配色变量</p>
+      </section>
+    </div>
+    <div class="hud">
+      <button type="button" id="prevBtn" aria-label="上一页">←</button>
+      <span id="slideCounter">1 / 5</span>
+      <button type="button" id="nextBtn" aria-label="下一页">→</button>
+    </div>
+    <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+  </div>
+  <script src="./js/reveal-lite.js"></script>
+</body>
+</html>

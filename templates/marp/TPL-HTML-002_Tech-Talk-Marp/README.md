@@ -5,7 +5,3 @@
 - **授权**：MIT License（自研开源）
 - **入口文件**：`slides.md`
 - **渲染方式**：安装 VS Code Marp 插件直接预览，或运行 `npm run build:html` / `npm run build:pdf`。
-
-
-
-

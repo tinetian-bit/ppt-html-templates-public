@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240">
+  <rect width="880" height="240" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="40" y="75" width="210" height="90" rx="10" fill="#1e3a8a"/>
+  <text x="145" y="115" fill="#ffffff" font-size="18" font-family="sans-serif" text-anchor="middle" font-weight="bold">Markdown 源稿</text>
+  <text x="145" y="142" fill="#bfdbfe" font-size="13" font-family="sans-serif" text-anchor="middle">slides.md + assets</text>
+  <line x1="250" y1="120" x2="335" y2="120" stroke="#2563eb" stroke-width="3"/>
+  <rect x="335" y="75" width="210" height="90" rx="10" fill="#2563eb"/>
+  <text x="440" y="115" fill="#ffffff" font-size="18" font-family="sans-serif" text-anchor="middle" font-weight="bold">Marp CLI 渲染</text>
+  <text x="440" y="142" fill="#dbeafe" font-size="13" font-family="sans-serif" text-anchor="middle">themes/tech-clean.css</text>
+  <line x1="545" y1="120" x2="630" y2="120" stroke="#2563eb" stroke-width="3"/>
+  <rect x="630" y="75" width="210" height="90" rx="10" fill="#0f766e"/>
+  <text x="735" y="115" fill="#ffffff" font-size="18" font-family="sans-serif" text-anchor="middle" font-weight="bold">多端交付产物</text>
+  <text x="735" y="142" fill="#ccfbf1" font-size="13" font-family="sans-serif" text-anchor="middle">HTML / PDF / PPTX</text>
+</svg>

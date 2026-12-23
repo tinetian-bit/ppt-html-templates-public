@@ -9,9 +9,3 @@
     "preview": "npx @marp-team/marp-cli -s . --theme ./themes/tech-clean.css"
   }
 }
-
-
-
-
-
-

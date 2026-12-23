@@ -1,7 +1,9 @@
-# TPL-HTML-002 æžç®€æŠ€æœ¯åˆ†äº«ï¼ˆMarp æ¨¡æ¿ï¼‰
+# TPL-HTML-002 极简技术分享（Marp 模板）
 
-- **æ¨¡æ¿ ID**ï¼šTPL-HTML-002
-- **ç‰ˆæœ¬**ï¼šv1.0ï¼ˆ2026-12-23ï¼‰
-- **æŽˆæƒ**ï¼šMIT Licenseï¼ˆè‡ªç ”å¼€æºï¼‰
-- **å…¥å£æ–‡ä»¶**ï¼š`slides.md`
-- **æ¸²æŸ“æ–¹å¼**ï¼šå®‰è£… VS Code Marp æ’ä»¶ç›´æŽ¥é¢„è§ˆï¼Œæˆ–è¿è¡Œ `npm run build:html` / `npm run build:pdf`ã€‚
+- **模板 ID**：TPL-HTML-002
+- **版本**：v1.0（2026-12-23）
+- **授权**：MIT License（自研开源）
+- **入口文件**：`slides.md`
+- **渲染方式**：安装 VS Code Marp 插件直接预览，或运行 `npm run build:html` / `npm run build:pdf`。
+
+

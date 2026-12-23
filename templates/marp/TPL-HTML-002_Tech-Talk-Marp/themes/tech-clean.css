@@ -1,0 +1,51 @@
+/* @theme tech-clean */
+@import 'default';
+
+section {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  padding: 56px 72px;
+}
+
+section.lead {
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  color: #1e3a8a;
+  font-size: 2.4em;
+  border-bottom: 4px solid #2563eb;
+  padding-bottom: 12px;
+}
+
+h2 {
+  color: #1e40af;
+  font-size: 1.55em;
+}
+
+code {
+  background: #f1f5f9;
+  color: #0f172a;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+th {
+  background: #1e3a8a;
+  color: #ffffff;
+}
+
+td, th {
+  border: 1px solid #cbd5e1;
+  padding: 10px 14px;
+}
